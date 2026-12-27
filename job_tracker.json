@@ -1,0 +1,137 @@
+[
+    {
+        "title": "Senior React Full-stack Developer",
+        "company": "Lemon.io",
+        "location": "USA, Canada, South Africa, Morocco, Europe, APAC, Latin America (LATAM), Western Asia (Middle East)",
+        "salary": "Not specified",
+        "url": "https://remotive.com/remote-jobs/software-development/senior-react-full-stack-developer-2091138",
+        "source": "Remotive",
+        "match_score": 28.0,
+        "matched_skills": [
+            ".NET",
+            "Java",
+            "Python"
+        ],
+        "missing_skills": [
+            "C#",
+            "ASP.NET Core",
+            "SQL",
+            "JavaScript",
+            "Power Apps",
+            "Power Automate",
+            "Power BI",
+            "SharePoint",
+            "Dataverse",
+            "SAP BTP",
+            "CAP",
+            "SAP UI5"
+        ],
+        "status": "Interested",
+        "date_added": "2026-12-27"
+    },
+    {
+        "title": "Tech Lead Full-Stack Rails Engineer",
+        "company": "Mitre Media",
+        "location": "USA, Canada, USA timezones",
+        "salary": "$170k - $200k",
+        "description": "About Mitre Media Mitre Media is redefining FinTech with AI-driven tools that empower millions of investors. Our portfolio, including Dividend.com and MutualFunds.com, leverages LLMs to deliver novel data insights and visually rich user experiences. For over a decade, we\u2019ve served individual investors, financial advisors, and top asset managers like BlackRock and Vanguard through our premium data, tools, and advertising solutions. Join our lean, entrepreneurial team to shape the future of AI-powered investing from your location \u00b13 hours from Eastern Time. Our users are deeply engaged, spending over 5 minutes per visit with a bounce rate below 10%, researching investments across hundreds of different categories. With 40 million brokerage accounts in the U.S., we take pride in building tools that make a real impact, fostering a culture of trust, innovation, and dynamism. If you\u2019re passionate about financial technology and AI, we\u2019d love to connect! About the Role As a Full-Stack Rails Tech Lead, you\u2019ll architect and implement LLM-powered web applications within our microservices-based Rails 8 platform. Reporting directly to our CTO, you\u2019ll collaborate with a small, high-impact team to deliver user experiences across Dividend.com, MutualFunds.com and other brands within our portfolio. This role combines expert Ruby on Rails skills with AI integration expertise, requiring you to leverage LLMs in your development workflow, state management and user interactions. You\u2019ll work in a remote-first hybrid environment, which encourages in person collaboration, using ShapeUp to manage projects that trade-off on-time delivery for de-scoped outcomes. As a technical leader, you'll have a seat at the table shaping system architecture, implementing core features all while embracing an entrepreneurial mindset and a \u201cget things done\u201d mentality. Responsibilities Architect and maintain Rails applications (Rails 8) Integrate LLMs into our microservices architecture for state management and real-time user experiences. Enhance front-end experiences with Hotwire, StimulusJS, or React, ensuring seamless AI-driven interactions. Optimize LLM inference for low latency and cost, using caching and asynchronous processing. Required Technical Skills Back-End Ruby (5+ years, expert-level) Ruby on Rails (Rails 6-8 preferred) PostgreSQL (or MySQL) Elasticsearch Redis Docker Front-End StimulusJS or JavaScript ES6 Tailwind CSS HTML HTTP AI Integration Experience integrating AI/ML models (e.g., LLMs, NLP) with web applications Familiarity with LLM frameworks (e.g., LangChain, Hugging Face) or APIs (e.g., xAI, Anthropic) Nice-to-Have Technical Skills Kubernetes for microservices orchestration React for advanced front-end components Graph databases for complex financial data Contributions to open-source RoR or AI projects Required Soft Skills Entrepreneurial mindset with a passion for AI and FinTech Natural leader who mentors and inspires teammates Problem-solver with a \u201cget things done\u201d mentality Excellent communication, thriving in remote and cross-team collaboration Attention to detail, ensuring clean, maintainable code Team player comfortable as an individual contributor Why Join Us? Impactful Work : Build AI-powered tools that help millions of investors make informed decisions from data-driven insights. Cutting-Edge Tech : Work with Rails 8, LLMs, and modern tools like Hotwire, Databricks, and xAI\u2019s API in a microservices architecture. Autonomy and Influence : Collaborate directly with our CEO and CTO to shape our AI-driven platform, with freedom to innovate. Competitive Compensation : $160,000\u2013$200,000 CAD/USD (based on experience) and benefits. Remote Flexibility : Remote-first (\u00b13 hours from ET) with hybrid in office collaboration in Toronto or NYC Growth Opportunities : Budget for AI and Rails conferences (e.g., NeurIPS, RailsConf), plus access to cutting-edge AI tools for experimentation. Dynamic Culture : Join a small, no-ego team passionate about trust, innovation, and making a difference in FinTech. About Mitre Media\u2019s AI-Driven Platform Mitre Media powers premium financial brands like Dividend.com and MutualFunds.com with the Mitre Platform. This platform integrates traditional content management, financial data, first-party data, ad revenue, and subscription tools, all enhanced by LLMs for rich, user-focused experiences. Our data-derived insights delight users, while our advertising solutions deliver unmatched performance for partners like BlackRock and Vanguard, leveraging advanced targeting and first-party data. How to Apply Submit your resume, GitHub profile, and a brief note on why you\u2019re excited about building AI-driven FinTech to jobs@mitremedia.com.",
+        "url": "https://remotive.com/remote-jobs/software-development/tech-lead-full-stack-rails-engineer-2069746",
+        "source": "Remotive",
+        "match_score": 17.3,
+        "matched_skills": [
+            "JavaScript"
+        ],
+        "missing_skills": [
+            "C#",
+            ".NET",
+            "ASP.NET Core",
+            "SQL",
+            "Java",
+            "Python",
+            "Power Apps",
+            "Power Automate",
+            "Power BI",
+            "SharePoint",
+            "Dataverse",
+            "SAP BTP",
+            "CAP",
+            "SAP UI5"
+        ],
+        "status": "Interested",
+        "date_added": "2026-12-27"
+    },
+    {
+        "title": "AI Engineer \u2013 DTC Platform Engineering",
+        "company": "PUMA Group",
+        "location": "Pune Division",
+        "salary": "Not specified",
+        "description": "",
+        "url": "https://www.linkedin.com/jobs/view/4489970393/",
+        "source": "LinkedIn",
+        "match_score": 85,
+        "matched_skills": [],
+        "missing_skills": [],
+        "status": "Interested",
+        "date_added": "2026-12-27"
+    },
+    {
+        "title": "SAP CAPM Technical Lead-Enterprise Apps",
+        "company": "Birlasoft",
+        "location": "Pune/Pimpri-Chinchwad Area",
+        "salary": "Not specified",
+        "description": "",
+        "url": "https://www.linkedin.com/jobs/view/4475979562/",
+        "source": "LinkedIn",
+        "match_score": 85,
+        "matched_skills": [
+            "CAPM"
+        ],
+        "missing_skills": [],
+        "status": "Interested",
+        "date_added": "2026-12-27"
+    },
+    {
+        "title": "Web Solutions Engineer I, YouTube",
+        "company": "Google",
+        "location": "Bengaluru",
+        "salary": "Not specified",
+        "description": "",
+        "url": "https://www.linkedin.com/jobs/view/4497331540/",
+        "source": "LinkedIn",
+        "match_score": 25,
+        "matched_skills": [],
+        "missing_skills": [],
+        "status": "Interested",
+        "date_added": "2026-12-27"
+    },
+    {
+        "title": "Web Solutions Engineer I, YouTube",
+        "company": "Google",
+        "location": "Bengaluru",
+        "salary": "Not specified",
+        "description": "",
+        "url": "https://www.linkedin.com/jobs/view/4505274673/",
+        "source": "LinkedIn",
+        "match_score": 25,
+        "matched_skills": [],
+        "missing_skills": [],
+        "status": "Interested",
+        "date_added": "2026-12-27"
+    },
+    {
+        "title": "SAP BTP Consultant",
+        "company": "Deloitte",
+        "location": "Pune Division, Maharashtra, India",
+        "salary": "Not specified",
+        "description": "",
+        "url": "https://www.linkedin.com/jobs/view/4464597932/",
+        "source": "LinkedIn",
+        "match_score": 85,
+        "matched_skills": [
+            "SAP BTP"
+        ],
+        "missing_skills": [],
+        "status": "Interested",
+        "date_added": "2026-12-27"
+    }
+]

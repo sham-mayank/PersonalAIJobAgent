@@ -1,0 +1,241 @@
+
+{
+  "profile_source": "Mayank_Sharma_SAP_BTP_Developer_Resume.pdf",
+
+  "professional_summary": "SAP BTP Developer with experience building cloud-native backend services, workflow automation and AI-driven applications. Experienced in SAP BTP, SAP CAP, Node.js, REST APIs, OData, Generative AI, LangGraph, LangChain and multi-agent systems. Interested in building scalable enterprise applications and intelligent automation solutions.",
+
+  "current_company": "Infosys Limited",
+  "current_role": "Digital Specialist Engineer",
+  "current_location": "Pune, India",
+  "current_employment_start": "November 2024",
+
+  "work_experience": [
+    {
+      "company": "Infosys Limited",
+      "role": "Digital Specialist Engineer",
+      "start_date": "November 2024",
+      "end_date": "Present",
+      "location": "Pune, India",
+      "responsibilities": [
+        "Developing cloud-native backend services and enterprise applications using SAP BTP and Node.js.",
+        "Building REST APIs and OData-based services for enterprise integrations.",
+        "Implementing dynamic approval routing and workflow orchestration.",
+        "Integrating more than five external enterprise systems.",
+        "Working on AI-driven application generation and multi-agent orchestration solutions.",
+        "Automating application generation, validation and error correction."
+      ],
+      "projects": [
+        {
+          "name": "Backend Provisioning and Workflow Orchestration Platform",
+          "technologies": [
+            "SAP BTP",
+            "Node.js",
+            "REST APIs",
+            "OData",
+            "Enterprise Integration"
+          ],
+          "description": "Developed backend services, dynamic approval routing and integrations with multiple enterprise systems. Contributed to resource lifecycle automation and workflow orchestration."
+        },
+        {
+          "name": "Agentic AI Orchestration Platform",
+          "technologies": [
+            "LangGraph",
+            "Generative AI",
+            "Multi-Agent Systems",
+            "CLI Automation"
+          ],
+          "description": "Worked on an AI-powered application generation platform with automated validation and error correction. Helped reduce application bootstrap time from days to minutes and setup effort by approximately 80%."
+        }
+      ]
+    },
+    {
+      "company": "Arima Consulting Services",
+      "role": "Software Developer Intern",
+      "start_date": "December 2023",
+      "end_date": "November 2024",
+      "technologies": [
+        "Python",
+        "Flask",
+        "LangChain",
+        "Google PaLM",
+        "AWS Lightsail",
+        "RAG"
+      ],
+      "responsibilities": [
+        "Worked on Python-based backend application development.",
+        "Developed applications using Flask.",
+        "Worked with LangChain and Google PaLM for AI-powered solutions.",
+        "Contributed to Retrieval-Augmented Generation (RAG) pipelines.",
+        "Worked with AWS Lightsail for application deployment."
+      ]
+    },
+    {
+      "company": "Scale AI",
+      "role": "AI Trainee",
+      "start_date": "June 2023",
+      "end_date": "November 2024",
+      "responsibilities": [
+        "Worked on AI training-related tasks and activities."
+      ]
+    }
+  ],
+
+  "education": [
+    {
+      "degree": "Bachelor of Technology",
+      "specialization": "Computer Science and Engineering",
+      "institution": "Pranveer Singh Institute of Technology",
+      "graduation_date": "July 2023",
+      "cgpa": "7.8/10"
+    }
+  ],
+
+  "technical_skills": {
+    "sap_btp": [
+      "SAP BTP",
+      "SAP CAP",
+      "CAPM",
+      "CDS",
+      "SAP Fiori",
+      "SAP UI5",
+      "SAP Build Process Automation",
+      "SAP Joule",
+      "SAP Cloud Foundry",
+      "SAP HANA Cloud",
+      "SAP Business Application Studio",
+      "MTA",
+      "MBT",
+      "CF CLI"
+    ],
+
+    "integration_and_security": [
+      "REST APIs",
+      "OData V4",
+      "SAP Cloud Connector",
+      "SAP API Management",
+      "Destination Service",
+      "XSUAA",
+      "Enterprise Integration"
+    ],
+
+    "backend_development": [
+      "Node.js",
+      "JavaScript",
+      "Python",
+      "Flask",
+      "Java",
+      "SQL",
+      "C",
+      "C++"
+    ],
+
+    "artificial_intelligence": [
+      "Generative AI",
+      "SAP AI Services",
+      "LangGraph",
+      "LangChain",
+      "RAG",
+      "MCP Servers",
+      "Prompt Engineering",
+      "Multi-Agent Systems",
+      "Vector Search",
+      "Agentic AI"
+    ],
+
+    "tools_and_devops": [
+      "Git",
+      "GitLab CI/CD",
+      "Docker",
+      "AWS Lightsail",
+      "CI/CD"
+    ]
+  },
+
+  "certifications": [
+    "SAP BTP Administrator",
+    "SAP Build Process Automation",
+    "SAP BTP Generative AI"
+  ],
+
+  "achievements": [
+    {
+      "name": "SAP Switzerland Hackathon",
+      "achievement": "Winner"
+    },
+    {
+      "name": "LeetCode",
+      "achievement": "Solved 500+ problems, top 10%, rating 1726"
+    },
+    {
+      "name": "CodeChef",
+      "achievement": "3-star rating, Cook-Off rank 178 out of 10,000"
+    },
+    {
+      "name": "TCS CodeVita",
+      "achievement": "Global rank 3274"
+    }
+  ],
+
+  "target_roles": [
+    "SAP BTP Developer",
+    "SAP CAP Developer",
+    "SAP Backend Developer",
+    "SAP Integration Developer",
+    "Node.js Backend Developer",
+    "Generative AI Developer",
+    "Agentic AI Developer",
+    "AI Application Developer"
+  ],
+
+  "career_tracks": {
+    "primary": [
+      "SAP BTP",
+      "SAP CAP",
+      "SAP Integration"
+    ],
+    "secondary": [
+      "Generative AI",
+      "Agentic AI",
+      "Multi-Agent Systems"
+    ],
+    "complementary": [
+      "Node.js Backend Development",
+      "Python Backend Development"
+    ]
+  },
+
+  "preferred_location": [
+    "Pune",
+    "Bangalore",
+    "Hyderabad",
+    "Nagpur",
+    "Remote"
+  ],
+
+  "career_priorities": [
+    "Good salary hike",
+    "Better company",
+    "Technical career growth",
+    "SAP BTP opportunities",
+    "Generative AI and Agentic AI opportunities"
+  ],
+
+  "current_salary": null,
+  "expected_salary": null,
+  "notice_period": null,
+
+  "job_search_preferences": {
+    "prioritize_relevant_technical_roles": true,
+    "prioritize_primary_career_track": true,
+    "consider_secondary_career_track": true,
+    "consider_backend_roles": true,
+    "prefer_jobs_in_preferred_locations": true,
+    "include_remote_jobs": true,
+    "avoid_unrelated_roles": true,
+    "require_batch_approval_before_applying": true,
+    "automatic_job_application": false,
+    "manual_job_description_input": false,
+    "evaluate_job_description_when_available": true,
+    "continue_with_title_based_matching_when_description_unavailable": true
+  }
+}
